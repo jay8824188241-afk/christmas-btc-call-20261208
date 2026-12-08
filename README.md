@@ -1,8 +1,9 @@
 # Christmas Day Bitcoin Call: $52,000 Relief Rally
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-Christmas%20Day%20Bitcoin%20Call-blue)](https://make.fun/competitions/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
-[![Entry](https://img.shields.io/badge/entry-christmas--btc--call--20261208-green)](https://github.com/jay8824188241-afk/christmas-btc-call-20261208)
-[![Referral](https://img.shields.io/badge/referral-d1n6bjq8-orange)](https://make.fun/?ref=d1n6bjq8)
+[![make.fun · u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e?utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
+[![rank](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/jay8824188241-afk/christmas-btc-call-20261208/rank.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
+[![reward](https://make.fun/badge/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e/jay8824188241-afk/christmas-btc-call-20261208/reward.svg)](https://make.fun/bounty/u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e?utm_source=github&utm_medium=readme&utm_campaign=u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e)
+
 
 A data-driven Christmas Day 2026 BTC forecast calling $52,000 on ETF-flow exhaustion, a leverage reset, and priced-in Fed tightening.
 
